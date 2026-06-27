@@ -120,6 +120,7 @@ export function About() {
                 src="/photoprofile.png"
                 alt="Ankush"
                 fill
+                sizes="48px"
                 className="object-cover object-top"
               />
             </div>

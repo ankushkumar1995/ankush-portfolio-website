@@ -182,6 +182,7 @@ export function Hero() {
                 src="/photoprofile.png"
                 alt="Ankush — Backend Engineer"
                 fill
+                sizes="(max-width: 768px) 112px, (max-width: 1024px) 160px, 320px"
                 className="object-cover object-top"
                 priority
               />
@@ -258,6 +259,7 @@ export function Hero() {
                 src="/photoprofile.png"
                 alt="Ankush — Backend Engineer"
                 fill
+                sizes="112px"
                 className="object-cover object-top"
                 priority
               />

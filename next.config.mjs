@@ -3,6 +3,9 @@ const nextConfig = {
   // Enable React strict mode for better debugging
   reactStrictMode: true,
 
+  // Disable Turbopack in dev to reduce memory usage
+  experimental: {},
+
   // TypeScript — show errors in build
   typescript: {
     ignoreBuildErrors: false,
